@@ -1,0 +1,6 @@
+framework module ChordinoCore {
+  umbrella header "ChordinoCore.h"
+  export *
+
+  module * { export * }
+}
